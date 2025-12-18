@@ -17,6 +17,8 @@ Mobile application to monitoring crypto currency in real time
 
 # System Design
 
+<img width="1422" height="583" alt="Screenshot 2025-12-18 at 11 22 38" src="https://github.com/user-attachments/assets/bf5bd578-d3fa-417d-bf24-f6b38f7ab9a6" />
+
 
 # Techs
 
